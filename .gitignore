@@ -1,0 +1,30 @@
+# Lean build artifacts
+.lake/
+build/
+lake-packages/
+
+# Documentation and paper files (managed separately)
+docs/
+paper/
+manuscript/
+manuscript_cn/
+*.pdf
+*.aux
+*.log
+*.bbl
+*.blg
+*.out
+*.toc
+*.synctex.gz
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Temporary files
+*.tmp
+*.bak
